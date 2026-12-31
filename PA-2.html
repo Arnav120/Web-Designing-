@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Room Booking</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f5;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-top: 5px solid red;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        h1 {
+            color: red;
+            text-align: center;
+        }
+
+        h3 {
+            color: red;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .field {
+            flex: 1;
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 7px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .book {
+            background: red;
+            color: white;
+        }
+
+        .reset {
+            background: #ddd;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hotel Room Booking</h1>
+
+    <h3>Guest Details</h3>
+
+    <div class="form-row">
+
+        <div class="field">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+        </div>
+
+        <div class="field">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter email" required>
+        </div>
+
+    </div>
+
+    <div class="form-row">
+
+        <div class="field">
+            <label>Pin Code</label>
+            <input type="text" placeholder="Enter pin code" >
+        </div>
+
+        <div class="field">
+            <label>Number of Guests</label>
+
+            <select>
+                <option>Select guests</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+            </select>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h3>Stay Details</h3>
+
+    <div class="form-row">
+
+        <div class="field">
+            <label>Check-In Date</label>
+            <input type="date">
+        </div>
+
+        <div class="field">
+            <label>Check-Out Date</label>
+            <input type="date">
+        </div>
+
+    </div>
+
+    <div class="field">
+        <label>Room Type</label>
+
+        <select>
+            <option>-- Select a room --</option>
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Suite Room</option>
+        </select>
+    </div>
+
+    <hr>
+
+    <div class="buttons">
+        <button class="book">Book Room</button>
+        <button class="reset" type="reset">Reset</button>
+    </div>
+
+</div>
+
+</body>
+</html>
