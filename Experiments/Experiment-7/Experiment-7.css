@@ -1,0 +1,71 @@
+/* Body */
+body {
+    margin: 20px 2%;
+    background-color: white;
+    padding: 10px;
+}
+
+/* Main Container */
+.container {
+    border: 2px solid black;
+    padding: 8px;
+    min-height: 170px;
+}
+
+/* Block Example - Header */
+header {
+    background-color: lightgray;
+    padding: 5px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+header span {
+    display: inline;
+    color: red;
+}
+
+/* Inline Block Navigation */
+.inline-block-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+}
+
+.inline-block-menu li {
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.inline-block-menu a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 5px;
+    background-color: lightblue;
+    color: purple;
+}
+
+/* Float Navigation */
+.float-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.float-menu li {
+    float: left;
+    margin-right: 5px;
+}
+
+.float-menu a {
+    display: block;
+    text-decoration: none;
+    padding: 10px 5px;
+    background-color: lightgreen;
+    color: purple;
+}
+
+/* Clear Example */
+.clear {
+    clear: both;
+}
